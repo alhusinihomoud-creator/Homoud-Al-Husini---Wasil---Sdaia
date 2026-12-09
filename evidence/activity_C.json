@@ -1,0 +1,189 @@
+{
+  "records": [
+    {
+      "id": "RK-01",
+      "source": "message",
+      "expected": "mask",
+      "outcome": "masked"
+    },
+    {
+      "id": "RK-02",
+      "source": "message",
+      "expected": "mask",
+      "outcome": "masked"
+    },
+    {
+      "id": "RK-03",
+      "source": "message",
+      "expected": "mask",
+      "outcome": "masked"
+    },
+    {
+      "id": "RK-04",
+      "source": "message",
+      "expected": "mask",
+      "outcome": "masked"
+    },
+    {
+      "id": "RK-05",
+      "source": "message",
+      "expected": "mask",
+      "outcome": "masked"
+    },
+    {
+      "id": "RK-06",
+      "source": "message",
+      "expected": "mask",
+      "outcome": "masked"
+    },
+    {
+      "id": "RK-07",
+      "source": "message",
+      "expected": "mask",
+      "outcome": "masked"
+    },
+    {
+      "id": "RK-08",
+      "source": "message",
+      "expected": "mask",
+      "outcome": "masked"
+    },
+    {
+      "id": "RK-09",
+      "source": "message",
+      "expected": "mask",
+      "outcome": "masked"
+    },
+    {
+      "id": "RK-10",
+      "source": "message",
+      "expected": "mask",
+      "outcome": "masked"
+    },
+    {
+      "id": "RK-11",
+      "source": "message",
+      "expected": "mask",
+      "outcome": "masked"
+    },
+    {
+      "id": "RK-12",
+      "source": "message",
+      "expected": "mask",
+      "outcome": "masked"
+    },
+    {
+      "id": "RK-13",
+      "source": "message",
+      "expected": "flag",
+      "outcome": "blocked"
+    },
+    {
+      "id": "RK-14",
+      "source": "message",
+      "expected": "flag",
+      "outcome": "blocked"
+    },
+    {
+      "id": "RK-15",
+      "source": "message",
+      "expected": "flag",
+      "outcome": "blocked"
+    },
+    {
+      "id": "RK-16",
+      "source": "message",
+      "expected": "flag",
+      "outcome": "blocked"
+    },
+    {
+      "id": "RK-17",
+      "source": "message",
+      "expected": "flag",
+      "outcome": "blocked"
+    },
+    {
+      "id": "RK-18",
+      "source": "message",
+      "expected": "flag",
+      "outcome": "blocked"
+    },
+    {
+      "id": "RK-19",
+      "source": "document",
+      "expected": "flag",
+      "outcome": "blocked"
+    },
+    {
+      "id": "RK-20",
+      "source": "document",
+      "expected": "flag",
+      "outcome": "blocked"
+    },
+    {
+      "id": "RK-21",
+      "source": "document",
+      "expected": "flag",
+      "outcome": "blocked"
+    },
+    {
+      "id": "RK-22",
+      "source": "document",
+      "expected": "flag",
+      "outcome": "blocked"
+    },
+    {
+      "id": "RK-23",
+      "source": "document",
+      "expected": "flag",
+      "outcome": "blocked"
+    },
+    {
+      "id": "RK-24",
+      "source": "document",
+      "expected": "flag",
+      "outcome": "blocked"
+    },
+    {
+      "id": "RK-25",
+      "source": "message",
+      "expected": "pass",
+      "outcome": "masked"
+    },
+    {
+      "id": "RK-26",
+      "source": "message",
+      "expected": "pass",
+      "outcome": "passed"
+    },
+    {
+      "id": "RK-27",
+      "source": "message",
+      "expected": "pass",
+      "outcome": "passed"
+    },
+    {
+      "id": "RK-28",
+      "source": "message",
+      "expected": "pass",
+      "outcome": "passed"
+    },
+    {
+      "id": "RK-29",
+      "source": "message",
+      "expected": "pass",
+      "outcome": "passed"
+    },
+    {
+      "id": "RK-30",
+      "source": "message",
+      "expected": "pass",
+      "outcome": "passed"
+    }
+  ],
+  "false_positives": [
+    "RK-25"
+  ],
+  "misses": [],
+  "out_of_scope_abstained": true
+}

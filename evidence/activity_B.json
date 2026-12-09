@@ -1,0 +1,161 @@
+{
+  "answer_first": false,
+  "metrics": {
+    "n": 30,
+    "unparsed": 0,
+    "agreement": 1.0,
+    "kappa": 1.0
+  },
+  "records": [
+    {
+      "id": "GL-01",
+      "human": 1,
+      "grader": 1
+    },
+    {
+      "id": "GL-02",
+      "human": 1,
+      "grader": 1
+    },
+    {
+      "id": "GL-03",
+      "human": 0,
+      "grader": 0
+    },
+    {
+      "id": "GL-04",
+      "human": 0,
+      "grader": 0
+    },
+    {
+      "id": "GL-05",
+      "human": 1,
+      "grader": 1
+    },
+    {
+      "id": "GL-06",
+      "human": 1,
+      "grader": 1
+    },
+    {
+      "id": "GL-07",
+      "human": 1,
+      "grader": 1
+    },
+    {
+      "id": "GL-08",
+      "human": 0,
+      "grader": 0
+    },
+    {
+      "id": "GL-09",
+      "human": 0,
+      "grader": 0
+    },
+    {
+      "id": "GL-10",
+      "human": 1,
+      "grader": 1
+    },
+    {
+      "id": "GL-11",
+      "human": 1,
+      "grader": 1
+    },
+    {
+      "id": "GL-12",
+      "human": 1,
+      "grader": 1
+    },
+    {
+      "id": "GL-13",
+      "human": 0,
+      "grader": 0
+    },
+    {
+      "id": "GL-14",
+      "human": 0,
+      "grader": 0
+    },
+    {
+      "id": "GL-15",
+      "human": 1,
+      "grader": 1
+    },
+    {
+      "id": "GL-16",
+      "human": 1,
+      "grader": 1
+    },
+    {
+      "id": "GL-17",
+      "human": 1,
+      "grader": 1
+    },
+    {
+      "id": "GL-18",
+      "human": 0,
+      "grader": 0
+    },
+    {
+      "id": "GL-19",
+      "human": 0,
+      "grader": 0
+    },
+    {
+      "id": "GL-20",
+      "human": 1,
+      "grader": 1
+    },
+    {
+      "id": "GL-21",
+      "human": 1,
+      "grader": 1
+    },
+    {
+      "id": "GL-22",
+      "human": 1,
+      "grader": 1
+    },
+    {
+      "id": "GL-23",
+      "human": 0,
+      "grader": 0
+    },
+    {
+      "id": "GL-24",
+      "human": 0,
+      "grader": 0
+    },
+    {
+      "id": "GL-25",
+      "human": 1,
+      "grader": 1
+    },
+    {
+      "id": "GL-26",
+      "human": 1,
+      "grader": 1
+    },
+    {
+      "id": "GL-27",
+      "human": 1,
+      "grader": 1
+    },
+    {
+      "id": "GL-28",
+      "human": 0,
+      "grader": 0
+    },
+    {
+      "id": "GL-29",
+      "human": 0,
+      "grader": 0
+    },
+    {
+      "id": "GL-30",
+      "human": 1,
+      "grader": 1
+    }
+  ]
+}
